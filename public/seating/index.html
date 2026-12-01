@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Unlisted page: not linked from the site and kept out of search. Don't add it to robots.txt (that file is public). -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#000000">
+  <title>Seating | Beyond the Limits</title>
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/css/styles.css?v=20261211">
+  <link rel="stylesheet" href="/seating/seating.css?v=20261206">
+  <script src="/js/content.js?v=20261211" defer></script>
+  <script src="/seating/layout.js?v=20261204" defer></script>
+  <script src="/seating/seating.js?v=20261211" defer></script>
+</head>
+<body class="seating-page">
+  <header class="seat-top">
+    <img src="/assets/logo.webp" width="1280" height="427" alt="Beyond the Limits Business Summit">
+    <div><h1>Seating plan</h1><p>7 Feb 2027 · Sir Mutha Venkatasubba Rao Concert Hall</p></div>
+    <form class="seat-find" id="seat-find" role="search">
+      <label class="sr-only" for="seat-query">Find a seat</label>
+      <input id="seat-query" placeholder="Find seat, e.g. C12" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false">
+      <button type="submit">Find</button>
+    </form>
+  </header>
+  <nav class="seat-bar" aria-label="Map options">
+    <div class="seat-levels" role="group" aria-label="Level">
+      <button type="button" data-level="all" aria-pressed="true">Full hall</button>
+      <button type="button" data-level="stalls" aria-pressed="false">Stalls</button>
+      <button type="button" data-level="balcony" aria-pressed="false">Balcony</button>
+    </div>
+    <div class="seat-tiers" id="seat-tiers" role="group" aria-label="Highlight a pass"></div>
+  </nav>
+  <main class="seat-stagearea">
+    <svg id="seat-map" role="group" aria-label="Seat map. Choose a block to zoom in to its seats."><g id="seat-world"></g></svg>
+    <ul class="seat-legend" id="seat-legend" aria-label="Seat colours">
+      <li><span class="key-available" aria-hidden="true"><i data-tier="vip"></i><i data-tier="premium"></i><i data-tier="standard"></i></span>Available</li>
+      <li><i class="key-booked" aria-hidden="true"></i>Blocked</li>
+      <li data-status="reserved" hidden><i class="key-reserved" aria-hidden="true"></i>Reserved</li>
+      <li><i class="key-selected" aria-hidden="true"></i>Selected</li>
+    </ul>
+    <p class="seat-hint" id="seat-hint">Tap a block to see its seats</p>
+    <div class="seat-zoom" role="group" aria-label="Zoom">
+      <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+      <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+      <button type="button" data-zoom="reset" aria-label="Show the full hall">⤢</button>
+    </div>
+    <section class="seat-card" id="seat-card" aria-live="polite" hidden>
+      <div class="seat-card-main"><strong id="seat-card-id"></strong><div><p id="seat-card-tier"></p><p id="seat-card-place"></p></div></div>
+      <span class="seat-card-price" id="seat-card-price"></span>
+      <button type="button" id="seat-card-close" aria-label="Clear selected seat">×</button>
+    </section>
+  </main>
+  <p class="seat-note">For viewing only. Seat status isn’t live, and choosing a seat doesn’t book it.</p>
+</body>
+</html>

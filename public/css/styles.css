@@ -773,6 +773,8 @@ mark { padding: .12em .23em .15em; border-radius: var(--radius-mark); color: var
   letter-spacing: .07em;
 }
 .ticket-button[aria-busy="true"] { opacity: .65; cursor: progress; }
+.ticket-seats { display: grid; place-items: center; align-self: center; min-height: 44px; margin-block: -2cqi -2.5cqi; padding-inline: .8rem; color: inherit; font-size: max(.8rem, 3.35cqi); font-weight: 600; line-height: 1.3; text-align: center; text-decoration: underline; text-underline-offset: 3px; }
+.ticket-seats:hover { text-decoration-thickness: 2px; }
 .ticket-vip .ticket-button { border-color: var(--clear); background: var(--black); color: var(--gold-light); }
 @media (hover: hover) { .ticket-button:hover { text-decoration: underline; text-underline-offset: .22em; } }
 

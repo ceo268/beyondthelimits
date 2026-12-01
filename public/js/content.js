@@ -211,6 +211,8 @@ const CONTENT = {
     // Set to true only after pass prices are enabled in Supabase (see README).
     salesOpen: true,
     ticketButton: "Get Your Pass",
+    // Link on each pass card to the seating map; {pass} becomes VIP, Premium or Standard. Leave blank to hide it.
+    seatLink: "See {pass} seats",
     tiers: [
       {
         variant: "standard", title: "Standard Pass", number: "No. 001-S", price: 2999,

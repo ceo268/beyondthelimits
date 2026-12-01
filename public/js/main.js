@@ -302,6 +302,7 @@ function renderPasses() {
               ${passes.salesOpen && window.SummitApi?.configured
                 ? `<button class="ticket-button" type="button" data-pass="${safe(variant)}" aria-label="${safe(`${passes.ticketButton}: ${title}`)}">${safe(passes.ticketButton)}</button>`
                 : `<span class="ticket-status">${safe(passes.comingSoon)}</span>`}
+              ${passes.seatLink ? `<a class="ticket-seats" href="/seating/?pass=${safe(variant)}">${safe(passes.seatLink.replace("{pass}", title.replace(/ Pass$/, "")))}</a>` : ""}
             </div>
           </article>
         </div>`).join("")}
