@@ -784,6 +784,13 @@ mark { padding: .12em .23em .15em; border-radius: var(--radius-mark); color: var
 .cta-copy h2 { text-wrap: pretty; }
 .cta-copy > p { margin-top: .85rem; color: var(--muted); }
 .cta-copy .button { margin-top: 1.35rem; }
+.cta-details { display: grid; gap: .55rem; margin: 1.2rem 0 0; }
+.cta-details > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .75rem; }
+.cta-details dt { min-width: 3.6rem; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.cta-details dd { margin: 0; }
+.cta-phones { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+.cta-details a { display: inline-block; padding-block: .35rem; color: var(--gold-light); font-weight: 600; overflow-wrap: anywhere; }
+@media (hover: hover) { .cta-details a:hover { text-decoration: underline; text-underline-offset: 3px; } }
 .cta-art { position: relative; align-self: end; max-width: 445px; }
 .cta-frame {
   width: 100%;

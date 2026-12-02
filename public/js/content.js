@@ -301,6 +301,9 @@ const CONTENT = {
     description: "Questions about the summit or pass availability? We’re happy to help.",
     button: "Email us",
     email: "events@beyondthelimits.co.in",
+    phones: ["+91 99629 65691", "+91 93456 60646"],
+    emailLabel: "Email",
+    phoneLabel: "Phone",
   },
   // Coupon popup. Shown once per visitor with a countdown of `minutes`. The code must also exist and be
   // enabled in Admin → Coupons (that's where the real discount is set and checked). Set enabled: false to hide it.
@@ -335,7 +338,7 @@ const CONTENT = {
     connectHeading: "Connect",
     locationHeading: "Location",
     updates: "Contact the organizers",
-    phone: "",
+    phones: ["+91 99629 65691", "+91 93456 60646"],
     socials: [
       { icon: "instagram", label: "Instagram", url: "" },
       { icon: "linkedin", label: "LinkedIn", url: "" },

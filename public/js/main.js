@@ -309,12 +309,18 @@ function renderPasses() {
     </div>`;
 }
 
+const phoneLink = (number) => `<a href="tel:${safe(number.replace(/[^+\d]/g, ""))}">${safe(number)}</a>`;
+
 function renderContact() {
   const emailLink = `mailto:${contact.email}`;
   $("#contact").innerHTML = `
     <div class="cta-copy">
       ${heading("contact-title", contact.heading)}
       <p>${safe(contact.description)}</p>
+      <dl class="cta-details">
+        <div><dt>${safe(contact.emailLabel)}</dt><dd><a href="${safe(emailLink)}">${safe(contact.email)}</a></dd></div>
+        ${contact.phones?.length ? `<div><dt>${safe(contact.phoneLabel)}</dt><dd class="cta-phones">${contact.phones.map(phoneLink).join("")}</dd></div>` : ""}
+      </dl>
       ${button(contact.button, emailLink, "primary", "diagonal")}
     </div>
     <div class="cta-art" aria-hidden="true">${icon("sparkle", "cta-sparkle")}<div class="art-frame cta-frame"></div></div>`;
@@ -332,7 +338,7 @@ function renderContact() {
       <div><h2>${safe(footer.connectHeading)}</h2>
         <a href="#contact">${safe(footer.updates)}</a>
         <a href="${safe(emailLink)}">${safe(contact.email)}</a>
-        ${footer.phone ? `<a href="tel:${safe(footer.phone.replace(/[^+\d]/g, ""))}">${safe(footer.phone)}</a>` : ""}
+        ${(footer.phones || []).map(phoneLink).join("")}
         ${socials.length ? `<div class="socials">${socials.join("")}</div>` : ""}
       </div>
       <div><h2>${safe(footer.locationHeading)}</h2><p>${safe(summit.venue)}</p>${dateText("long")}</div>
